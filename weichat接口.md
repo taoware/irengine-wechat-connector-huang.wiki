@@ -2,6 +2,10 @@
 * [新建活动](weichat接口/#新建活动)   
 * [新建推送文本消息](weichat接口/#新建推送文本消息)   
 * [新建推送图文消息](weichat接口/#新建推送图文消息)   
+* [查询活动](weichat接口/#查询活动)   
+* [查询推送信息](weichat接口/#查询推送信息)   
+* [禁用/启用该活动](weichat接口/#禁用/启用该活动)   
+* [禁用/启用该推送消息](weichat接口/#禁用/启用该推送消息)   
 
 ###新建活动  
 **url:**   
@@ -63,3 +67,42 @@ form-data
 |url|true|String|点击图文消息跳转的链接|
 |picUrl|true|String|图文消息展示图片的url|
 |title|true|String|图文消息标题|
+
+###查询活动  
+**url:**   
+vps1.taoware.com/activity  
+**请求方式:**   
+GET   
+**url params:**   
+可选:  
+不填:查询全部  
+id:查询指定id的活动  
+type:根据活动类型查询活动  
+   
+###查询推送信息  
+**url:**   
+vps1.taoware.com/message  
+**请求方式:**   
+GET   
+**url params:**   
+可选:  
+不填:查询全部  
+id:查询指定id的推送消息  
+type:根据推送消息类型查询活动(news:图文,text:文本)  
+
+###禁用/启用该活动   
+**url:**   
+vps1.taoware.com/activity/{id}/disable   
+**请求方式:**   
+GET   
+**url params:**   
+无   
+
+###禁用/启用该推送消息   
+**url:**   
+vps1.taoware.com/message/{id}/disable   
+**请求方式:**   
+GET   
+**url params:**   
+无   
+
