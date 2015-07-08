@@ -1,5 +1,6 @@
 ###快捷导航:   
 * [新建活动](weichat接口/#新建活动)   
+* [新建跳转活动](weichat接口/#新建跳转活动)   
 * [新建推送文本消息](weichat接口/#新建推送文本消息)   
 * [新建推送图文消息](weichat接口/#新建推送图文消息)   
 * [查询活动](weichat接口/#查询活动)   
@@ -26,6 +27,26 @@ form-data
 |startDate|true|Stirng|活动开始日期,格式为:2015-7-3|
 |endDate|true|Stirng|活动结束日期,格式为:2015-7-3|
 |file|true|file|活动压缩文件:格式为zip|
+
+###新建跳转活动   
+**url:**   
+vps1.taoware.com/activity  
+**请求方式:**   
+POST   
+**url params:**   
+无.   
+**数据提交方式:**   
+form-data   
+**参数:**   
+
+| 参数名      | 是否必填  | 类型  |说明   |
+|:-------------:|:-------------:|:-----:|:-----:|
+|name|true|String|决定菜单名|
+|type|true|String|url|
+|description|true|Stirng|活动描述|
+|startDate|true|Stirng|活动开始日期,格式为:2015-7-3|
+|endDate|true|Stirng|活动结束日期,格式为:2015-7-3|
+|url|true|file|要跳转的链接,比如:https://www.baidu.com/|
 
 ###新建推送文本消息  
 **url:**   
