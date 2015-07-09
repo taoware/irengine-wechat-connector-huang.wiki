@@ -39,7 +39,7 @@ GET
 **url params:**   
 无   
 **返回:**   
-...json
+```json
 [
     {
         "id": 1407,
@@ -62,7 +62,7 @@ GET
         "unionId": "o4Ss8uMw0Wmq796SyV8SxQsn4zMI"
     }
 ]
-...
+```
 
 ###新建跳转活动   
 **url:**   
