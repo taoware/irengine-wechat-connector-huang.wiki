@@ -1,6 +1,7 @@
 ###快捷导航:   
 * [新建活动](weichat接口/#新建活动)   
-* [新建跳转活动](weichat接口/#新建跳转活动)   
+* [查询活动参与者的详细信息](weichat接口/#查询活动参与者的详细信息)   
+* [新建跳转活动](weichat接口/#新建跳转活动)  
 * [新建推送文本消息](weichat接口/#新建推送文本消息)   
 * [新建推送图文消息](weichat接口/#新建推送图文消息)   
 * [查询活动](weichat接口/#查询活动)   
@@ -27,6 +28,41 @@ form-data
 |startDate|true|Stirng|活动开始日期,格式为:2015-7-3|
 |endDate|true|Stirng|活动结束日期,格式为:2015-7-3|
 |file|true|file|活动压缩文件:格式为zip|
+
+###查询活动参与者的详细信息   
+**url:**   
+vps1.taoware.com/activity/{activity_id}/wcUsers   
+**示例url:**   
+vps1.taoware.com/activity/1396/wcUsers   
+**请求方式:**   
+GET   
+**url params:**   
+无   
+**返回:**   
+...json
+[
+    {
+        "id": 1407,
+        "openId": "oKQu3sw532uqxYrdsRIfX6nnWajw",
+        "nickname": "宋搏黄",
+        "sex": "女",
+        "city": "",
+        "province": "",
+        "country": "中国",
+        "unionId": "o4Ss8uG0GwIVNHHAs5yBQT8xxpcI"
+    },
+    {
+        "id": 1408,
+        "openId": "oKQu3s-AdJT8RmIkkyLOrpMhgFc0",
+        "nickname": "bigezhang",
+        "sex": "男",
+        "city": "",
+        "province": "上海",
+        "country": "中国",
+        "unionId": "o4Ss8uMw0Wmq796SyV8SxQsn4zMI"
+    }
+]
+...
 
 ###新建跳转活动   
 **url:**   
