@@ -37,7 +37,8 @@ vps1.taoware.com/activity/1396/wcUsers
 **请求方式:**   
 GET   
 **url params:**   
-无   
+offset:第几页(如不填这两个参数则视为普通查询)   
+limit:每页显示条数    
 **返回:**   
 ```json
 [
@@ -135,6 +136,8 @@ GET
 不填:查询全部  
 id:查询指定id的活动  
 type:根据活动类型查询活动  
+offset:第几页(如不填这两个参数则视为普通查询)   
+limit:每页显示条数    
    
 ###查询推送信息  
 **url:**   
